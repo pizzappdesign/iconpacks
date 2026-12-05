@@ -1,13 +1,13 @@
 {
-  "latestVersion": "7.2",
-  "latestVersionCode": 720,
+  "latestVersion": "7.3",
+  "latestVersionCode": 730,
   "disableRequest": {
-    "below": 720
+    "below": 730
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.pureessence",
   "releaseNotes": [
-    "✅ Added 150+ <b>New</b> Black Icons",
-    "✨ Redesigned 50+ <b>Old</b> Icons",
+    "✅ Added 100+ <b>New</b> Black Icons",
+    "✨ Redesigned 54+ <b>Old</b> Icons",
 	"Icons requested up to 26 October added",
 	"Icons after 27 October coming next update"
   ],
