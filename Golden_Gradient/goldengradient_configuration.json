@@ -1,15 +1,15 @@
 {
-  "latestVersion": "7.2",
-  "latestVersionCode": 720,
+  "latestVersion": "7.3",
+  "latestVersionCode": 730,
   "disableRequest": {
-    "below": 720
+    "below": 730
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.goldengradient",
   "releaseNotes": [
-    "✅ Added 400+ New <b>Golden Gradient</b> Icons",
+    "✅ Added 450+ New <b>Golden Gradient</b> Icons",
     "✨ Redesigned 100+ <b>Old</b> Icons",
-	"Icons requested up to 26 October added",
-	"Icons after 27 October coming next update"
+	"Icons requested up to 25 November added",
+	"Icons after 26 November coming next update"
   ],
   "wallpapers": [
     {
