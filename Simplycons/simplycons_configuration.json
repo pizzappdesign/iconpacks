@@ -1,15 +1,13 @@
 {
-  "latestVersion": "0.83",
-  "latestVersionCode": 83,
+  "latestVersion": "0.84",
+  "latestVersionCode": 84,
   "disableRequest": {
-    "below": 83
+    "below": 84
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "⚡ <b>In-app updates</b>: new versions download while you keep creating, then just restart",
-    "🚀 <b>Get the update</b> now works right inside the app",
-    "🌐 A new <b>website</b> button on the About page",
-    "🤖 A fresh <b>Android</b> icon for more of our apps",
-    "🧹 A cleaner <b>open-source licences</b> page, just tap a library to see its code"
+    "🛠️ <b>Under the hood</b> refresh with newer build tools",
+    "🔎 The home preview <b>search</b> now runs on Android's newest text field",
+    "🎨 <b>Colour sliders</b> and the <b>request review</b> sheet moved to the latest components"
   ]
 }
