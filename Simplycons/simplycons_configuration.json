@@ -1,12 +1,12 @@
 {
-  "latestVersion": "0.85",
-  "latestVersionCode": 85,
+  "latestVersion": "0.86",
+  "latestVersionCode": 86,
   "disableRequest": {
-    "below": 85
+    "below": 86
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "⭐ <b>Rate Simplycons</b> without leaving the app: Google Play may ask once your pack is installed",
-    "📚 <b>In-App Review</b> joins the open-source licences list"
+    "🧩 <b>Home screen icons</b> now run on <b>Jetpack Glance</b>: the ones you already placed stay where they are",
+    "📚 <b>Glance and WorkManager</b> join the open-source licences list"
   ]
 }
