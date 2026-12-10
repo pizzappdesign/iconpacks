@@ -1,14 +1,16 @@
 {
-  "latestVersion": "0.81",
-  "latestVersionCode": 81,
+  "latestVersion": "0.82",
+  "latestVersionCode": 82,
   "disableRequest": {
-    "below": 81
+    "below": 82
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "✅ Added 450+ New <b>Simply You</b> Icons",
-    "✨ Redesigned 100+ <b>Old</b> Icons",
-	"Icons requested up to 25 November added",
-	"Icons after 26 November coming next update"
+    "✨ A brand new <b>About</b> page",
+    "🔄 <b>Check for updates</b> with one tap",
+    "📰 <b>What's new</b> now comes fresh from online",
+    "📬 <b>Icon requests</b> need the latest version and a connection, so you never ask for an icon that is already there",
+    "🔒 Quick links to the <b>Privacy Policy</b> and <b>Terms</b>",
+    "📚 Every open-source library now links to its <b>source code</b>"
   ]
 }
