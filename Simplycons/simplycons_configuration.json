@@ -1,16 +1,13 @@
 {
-  "latestVersion": "0.90",
-  "latestVersionCode": 90,
+  "latestVersion": "0.91",
+  "latestVersionCode": 91,
   "disableRequest": {
-    "below": 90
+    "below": 91
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "🗑 <b>Uninstall a pack</b> from Simplycons: in a pack's menu, on the Create step and on pre-made packs you installed",
-    "💾 <b>Packs are saved as a file</b>: the APK is saved where you choose, then <b>Open downloads</b> takes you to it to install, with no install permission needed",
-    "🔄 <b>Update an installed pack</b> now shows only for packs Simplycons built on this phone",
-    "👆 <b>Choose your icons starts empty</b>: pick one, then Continue. Picking Simplycons shows what is missing and lets you request it",
-    "🚩 <b>Missing an icon?</b> A small card on the Create step lets you request the apps Simplycons has no icon for",
-    "🧹 <b>Tidier screens</b>: Effect fine-tune, Pack options and Other ways have fewer, clearer options"
+    "⭐ <b>Remade request pop-up</b>: choose a <b>Premium request</b> (guaranteed in the next update) or a free one, and buy icons right from it",
+    "↔ <b>Chosen apps scroll sideways</b> in the pop-up, so the buttons are always in view",
+    "🎟 <b>Free requests</b> are limited to <b>20 icons</b> for each version of the app; the limit starts again with the next version"
   ]
 }
