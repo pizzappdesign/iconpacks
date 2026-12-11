@@ -1,14 +1,16 @@
 {
-  "latestVersion": "0.89",
-  "latestVersionCode": 89,
+  "latestVersion": "0.90",
+  "latestVersionCode": 90,
   "disableRequest": {
-    "below": 89
+    "below": 90
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "🧹 <b>Tidier Effect fine-tune</b>: just search and cards, like Shape and Glyph",
-    "🗑 <b>Simpler Pack options and Other ways</b>: the pack icon is always the mosaic, only Material You packs are adaptive, and the Import button, Source folder and Showcase card are gone",
+    "🗑 <b>Uninstall a pack</b> from Simplycons: in a pack's menu, on the Create step and on pre-made packs you installed",
+    "💾 <b>Packs are saved as a file</b>: the APK is saved where you choose, then <b>Open downloads</b> takes you to it to install, with no install permission needed",
+    "🔄 <b>Update an installed pack</b> now shows only for packs Simplycons built on this phone",
+    "👆 <b>Choose your icons starts empty</b>: pick one, then Continue. Picking Simplycons shows what is missing and lets you request it",
     "🚩 <b>Missing an icon?</b> A small card on the Create step lets you request the apps Simplycons has no icon for",
-    "👆 <b>Choose your icons starts empty</b>: pick one, then Continue. Picking Simplycons shows what is missing and lets you request it"
+    "🧹 <b>Tidier screens</b>: Effect fine-tune, Pack options and Other ways have fewer, clearer options"
   ]
 }
