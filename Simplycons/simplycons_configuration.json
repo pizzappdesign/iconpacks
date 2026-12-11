@@ -1,12 +1,15 @@
 {
-  "latestVersion": "0.86",
-  "latestVersionCode": 86,
+  "latestVersion": "0.88",
+  "latestVersionCode": 88,
   "disableRequest": {
-    "below": 86
+    "below": 88
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "🧩 <b>Home screen icons</b> now run on <b>Jetpack Glance</b>: the ones you already placed stay where they are",
-    "📚 <b>Glance and WorkManager</b> join the open-source licences list"
+    "🎛 <b>Fine-tune is split</b>: <b>Shape</b>, <b>Glyph</b> and <b>Effect</b> each open only their own controls, and the preview stays in view while you scroll",
+    "🔀 <b>Shuffle</b> on every tab changes just that part: the shape, the glyph colour or the effect",
+    "🧭 <b>Glyph options fit your icons</b>: Simplycons, stock and letter packs each show only what applies to them",
+    "↔ Long lists of options now <b>scroll sideways</b> instead of filling the screen",
+    "🆕 <b>Update an installed pack</b> with the apps you installed since, from the home page"
   ]
 }
