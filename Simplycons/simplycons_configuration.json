@@ -1,15 +1,16 @@
 {
-  "latestVersion": "0.98",
-  "latestVersionCode": 98,
+  "latestVersion": "0.99",
+  "latestVersionCode": 99,
   "disableRequest": {
-    "below": 98
+    "below": 99
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "🔄 <b>Pack updates</b> show their progress from the start, and no longer leave an empty file behind",
-    "✋ <b>Cancelling an export</b> at the last moment keeps the file you were replacing",
-    "🔑 <b>Key backups</b> clean up after themselves if the password is lost along the way",
-    "💾 <b>Restoring a backup</b> no longer holds up the app when you leave it",
-    "🔢 The number of <b>edited apps</b> is now right"
+    "⚡ <b>Faster start</b>: your apps and packs appear almost at once",
+    "🏠 <b>Back where you left off</b>: reopening the app returns to the page you were on",
+    "✨ <b>Smoother loading</b>: icons fade into place and the home page no longer jumps",
+    "📦 <b>Export progress</b> now fills as your icons are drawn",
+    "📬 <b>Icon requests</b>: browse and tick apps without waiting for the version check",
+    "🐞 Fixed a <b>crash</b> that could happen while the app was opening"
   ]
 }
