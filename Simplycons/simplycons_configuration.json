@@ -1,14 +1,15 @@
 {
-  "latestVersion": "0.96",
-  "latestVersionCode": 96,
+  "latestVersion": "0.98",
+  "latestVersionCode": 98,
   "disableRequest": {
-    "below": 96
+    "below": 98
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "🔍 New <b>search</b> on Ready-made, My packs and Settings: tap the button at the top right",
-    "⚙️ <b>Settings</b> is easier to scan, in <b>three groups</b> with colourful icons",
-    "👀 Your <b>theme</b>, <b>export size</b> and <b>storage used</b> now show right in the Settings list",
-    "📐 Page titles now <b>line up</b> with what's below them on the four main pages"
+    "🔄 <b>Pack updates</b> show their progress from the start, and no longer leave an empty file behind",
+    "✋ <b>Cancelling an export</b> at the last moment keeps the file you were replacing",
+    "🔑 <b>Key backups</b> clean up after themselves if the password is lost along the way",
+    "💾 <b>Restoring a backup</b> no longer holds up the app when you leave it",
+    "🔢 The number of <b>edited apps</b> is now right"
   ]
 }
