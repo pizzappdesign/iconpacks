@@ -1,16 +1,14 @@
 {
-  "latestVersion": "0.99",
-  "latestVersionCode": 99,
+  "latestVersion": "1.00",
+  "latestVersionCode": 100,
   "disableRequest": {
-    "below": 99
+    "below": 100
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "⚡ <b>Faster start</b>: your apps and packs appear almost at once",
-    "🏠 <b>Back where you left off</b>: reopening the app returns to the page you were on",
-    "✨ <b>Smoother loading</b>: icons fade into place and the home page no longer jumps",
-    "📦 <b>Export progress</b> now fills as your icons are drawn",
-    "📬 <b>Icon requests</b>: browse and tick apps without waiting for the version check",
-    "🐞 Fixed a <b>crash</b> that could happen while the app was opening"
+    "🎨 <b>New Icons tab</b>: choose where your icons come from right inside the editor",
+    "🆕 <b>Fresh start</b>: new packs no longer have an icon source picked for you",
+    "📱 <b>Large screens</b>: better spacing on tablets and foldables",
+    "🧹 <b>Tidied up</b> behind the scenes"
   ]
 }
