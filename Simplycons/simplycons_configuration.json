@@ -1,13 +1,15 @@
 {
-  "latestVersion": "0.91",
-  "latestVersionCode": 91,
+  "latestVersion": "0.92",
+  "latestVersionCode": 92,
   "disableRequest": {
-    "below": 91
+    "below": 92
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "⭐ <b>Remade request pop-up</b>: choose a <b>Premium request</b> (guaranteed in the next update) or a free one, and buy icons right from it",
-    "↔ <b>Chosen apps scroll sideways</b> in the pop-up, so the buttons are always in view",
-    "🎟 <b>Free requests</b> are limited to <b>20 icons</b> for each version of the app; the limit starts again with the next version"
+    "🎯 <b>New Apps step</b>: theme <b>all apps</b> or only the ones you choose, with search, filters and a pinned toolbar",
+    "🎨 <b>One editor for pack and single icons</b>: the same <b>Shape, Glyph and Effect</b> screens, with Shuffle and Fine-tune",
+    "👀 The <b>Style preview</b> shows only the apps in your pack",
+    "🚩 <b>Report an icon problem</b> by email with a ZIP attached (latest version and internet needed)",
+    "🛠 Fixed a <b>freeze</b> when switching the icon source, plus a <b>Reset</b> button and safer autosave"
   ]
 }
