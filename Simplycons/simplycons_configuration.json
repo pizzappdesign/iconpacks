@@ -1,16 +1,14 @@
 {
-  "latestVersion": "0.95",
-  "latestVersionCode": 95,
+  "latestVersion": "0.96",
+  "latestVersionCode": 96,
   "disableRequest": {
-    "below": 95
+    "below": 96
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "🗂️ Ready-made packs now have <b>categories</b>: Dark, Light, Colourful, Glass, 3D, Seasons and more, with a <b>fresh pick</b> on the home page each time",
-    "✨ <b>Simplycons Pro</b>: one payment, no subscription, for <b>every designer pack</b>, all <b>shapes and effects</b>, custom gradients and fonts",
-    "🎁 Still free: make, install and update a pack for <b>every app</b>, with Material You, random packs and <b>8 designer packs</b>",
-    "🧪 Try any <b>Pro</b> choice in the editor. Packs that use Pro features need Pro to export, or <b>remove them in one tap</b>",
-    "📦 Free: up to <b>3 packs</b> and <b>4 home-screen icons</b>. Pro: unlimited, plus <b>384 px</b> icons and <b>PNG ZIP</b> export",
-    "📬 Free icon requests are now <b>2 icons per version</b>. Premium icons stack up to <b>60</b>, and each premium request can be <b>sent again once</b>"
+    "🔍 New <b>search</b> on Ready-made, My packs and Settings: tap the button at the top right",
+    "⚙️ <b>Settings</b> is easier to scan, in <b>three groups</b> with colourful icons",
+    "👀 Your <b>theme</b>, <b>export size</b> and <b>storage used</b> now show right in the Settings list",
+    "📐 Page titles now <b>line up</b> with what's below them on the four main pages"
   ]
 }
