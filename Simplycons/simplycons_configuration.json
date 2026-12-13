@@ -1,14 +1,14 @@
 {
-  "latestVersion": "1.03",
-  "latestVersionCode": 103,
+  "latestVersion": "1.05",
+  "latestVersionCode": 105,
   "disableRequest": {
-    "below": 103
+    "below": 105
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "🎨 <b>New app icon</b>: four bright shapes on a tidy grid, with a matching themed icon",
-    "✨ <b>New opening</b>: on Android 12 and later, the shapes spin in, light up and settle into place",
-    "👀 <b>Before and after</b>: tap the eye on a ready-made pack and drag the line to compare your icons with the new ones",
-    "🧩 <b>Simpler ready-made packs</b>: less text, and one tap to request the icons you are missing"
+    "⚙️ <b>Clearer Settings</b>: fewer words, and the light, dark and system themes one tap away",
+    "💡 <b>Help and about together</b>: everything on one page, with a button for Pro",
+    "👑 <b>New look for Pro</b>: a crown on its button, and a tidier page behind it",
+    "📦 <b>Neater My packs</b>: pictures and buttons line up, and an empty list says so at a glance"
   ]
 }
