@@ -1,14 +1,14 @@
 {
-  "latestVersion": "1.01",
-  "latestVersionCode": 101,
+  "latestVersion": "1.03",
+  "latestVersionCode": 103,
   "disableRequest": {
-    "below": 101
+    "below": 103
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "📦 <b>Free packs</b>: the free version now keeps 2 packs. If you already have more, they all stay",
-    "🗑️ <b>Safer deleting</b>: the app asks before a pack is deleted. Without Pro it is gone for good",
-    "✨ <b>Pro</b>: restoring deleted packs, and backup and restore in Settings, are now part of Pro",
-    "🎬 <b>Smoother</b>: the Manage apps button glides in when you choose your icons"
+    "🎨 <b>New app icon</b>: four bright shapes on a tidy grid, with a matching themed icon",
+    "✨ <b>New opening</b>: on Android 12 and later, the shapes spin in, light up and settle into place",
+    "👀 <b>Before and after</b>: tap the eye on a ready-made pack and drag the line to compare your icons with the new ones",
+    "🧩 <b>Simpler ready-made packs</b>: less text, and one tap to request the icons you are missing"
   ]
 }
