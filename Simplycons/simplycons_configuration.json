@@ -1,11 +1,13 @@
 {
-  "latestVersion": "1.05",
-  "latestVersionCode": 105,
+  "latestVersion": "1.07",
+  "latestVersionCode": 107,
   "disableRequest": {
-    "below": 105
+    "below": 107
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
+    "👋 <b>New welcome page</b>: colour and shapes up to the top, and more of what the app can do. See it again from Help and about",
+    "📖 <b>Better on folding phones</b>: pages make room for the fold and use the screen up to its edges",
     "⚙️ <b>Clearer Settings</b>: fewer words, and the light, dark and system themes one tap away",
     "💡 <b>Help and about together</b>: everything on one page, with a button for Pro",
     "👑 <b>New look for Pro</b>: a crown on its button, and a tidier page behind it",
