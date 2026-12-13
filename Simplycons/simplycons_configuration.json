@@ -1,11 +1,13 @@
 {
-  "latestVersion": "1.07",
-  "latestVersionCode": 107,
+  "latestVersion": "1.08",
+  "latestVersionCode": 108,
   "disableRequest": {
-    "below": 107
+    "below": 108
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
+    "🌫️ <b>Softer scrolling</b>: pages, lists and rows fade out at the edges where there is more to see",
+    "➕ <b>Clearer create button</b>: a plus on a shape shows the way to a new pack",
     "👋 <b>New welcome page</b>: colour and shapes up to the top, and more of what the app can do. See it again from Help and about",
     "📖 <b>Better on folding phones</b>: pages make room for the fold and use the screen up to its edges",
     "⚙️ <b>Clearer Settings</b>: fewer words, and the light, dark and system themes one tap away",
