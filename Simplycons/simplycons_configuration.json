@@ -1,11 +1,12 @@
 {
-  "latestVersion": "1.08",
-  "latestVersionCode": 108,
+  "latestVersion": "1.09",
+  "latestVersionCode": 109,
   "disableRequest": {
-    "below": 108
+    "below": 109
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
+    "🎨 <b>Fresh standard colours</b>: warm, calm backgrounds let your icons stand out, with touches of teal and text that is easier to read",
     "🌫️ <b>Softer scrolling</b>: pages, lists and rows fade out at the edges where there is more to see",
     "➕ <b>Clearer create button</b>: a plus on a shape shows the way to a new pack",
     "👋 <b>New welcome page</b>: colour and shapes up to the top, and more of what the app can do. See it again from Help and about",
