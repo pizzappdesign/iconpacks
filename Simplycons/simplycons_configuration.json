@@ -1,11 +1,12 @@
 {
-  "latestVersion": "1.12",
-  "latestVersionCode": 112,
+  "latestVersion": "1.13",
+  "latestVersionCode": 113,
   "disableRequest": {
-    "below": 112
+    "below": 113
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
+    "🌍 <b>More natural translations</b>: German, Spanish, French and Portuguese texts read better all through the app",
     "📦 <b>Roomier My packs</b>: long names show on two lines, and Export is in the menu of each pack",
     "👁️ <b>Easier Contrast choice</b>: the four levels in Settings have room for their full names",
     "✍️ <b>Clearer words</b>: shorter, plainer texts all through the app, in every language",
