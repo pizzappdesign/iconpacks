@@ -1,12 +1,12 @@
 {
-  "latestVersion": "1.37",
-  "latestVersionCode": 137,
+  "latestVersion": "1.41",
+  "latestVersionCode": 141,
   "disableRequest": {
-    "below": 137
+    "below": 141
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "💎 <b>Eighteen new ready-made packs</b>: metals and gems like Gold, Copper, Sapphire and Topaz, see-through Transparent White, and symbols with no shape behind them",
+    "💎 <b>Nineteen new ready-made packs</b>: colorful symbols on white in iDevice Light, metals and gems like Gold, Copper, Sapphire and Topaz, see-through Transparent White, and symbols with no shape behind them",
     "🕳️ <b>Color Void, Deep Void and Night Void</b>: symbols cut out of a disc, so your wallpaper shows through. Color Void takes each app's own color",
     "🏷️ <b>Tidier ready-made packs</b>: some have new names, like iDevice White and Nova Black, and eleven older ones have retired",
     "✨ <b>Shapeless Material You icons</b>: symbols alone, in your wallpaper's colors",
@@ -32,9 +32,13 @@
     "📖 <b>Better on folding phones</b>: pages make room for the fold and use the screen up to its edges",
     "⚙️ <b>Clearer Settings</b>: fewer words, and the light, dark and system themes one tap away, as icons that fill in when picked",
     "↔️ <b>Better before and after</b>: on the home page, slide the line all the way to either side to see every icon in full",
-    "⚡ <b>Smoother motion</b>: the home screen preview opens more smoothly, and the before and after line keeps up with your finger",
+    "⚡ <b>Smoother motion</b>: the home screen preview opens more smoothly, the before and after line keeps up with your finger, and the bar at the top no longer flashes when you switch between light and dark",
     "💡 <b>Help and about together</b>: everything on one page, with a button for Pro",
     "👑 <b>New look for Pro</b>: a crown on its button, and a tidier page behind it, with text the same size as on the welcome page",
+    "🎛️ <b>Fine-tune is part of Pro</b>: try every setting in the editor for free. To export a pack or add home screen icons with them, get Pro or continue with the free options",
+    "🏠 <b>Home screen icons, new limits</b>: up to 10 for free and up to 20 with Pro. Icons already on your home screen stay",
+    "📱 <b>Better fit on the home screen</b>: icons and their names suit small grids and Samsung's One UI better",
+    "👑 <b>A welcome to Pro</b>: after buying, see what you have and go straight to the ready-made packs",
     "⚪ <b>Cleaner white icons</b>: a few symbols that were slightly off-white are now pure white like the rest"
   ]
 }
