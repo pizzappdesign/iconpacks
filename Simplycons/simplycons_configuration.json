@@ -1,19 +1,24 @@
 {
-  "latestVersion": "1.33",
-  "latestVersionCode": 133,
+  "latestVersion": "1.34",
+  "latestVersionCode": 134,
   "disableRequest": {
-    "below": 133
+    "below": 134
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
+    "💎 <b>Eighteen new ready-made packs</b>: metals and gems like Gold, Copper, Sapphire and Topaz, see-through Transparent White, and symbols with no shape behind them",
+    "🕳️ <b>Color Void, Deep Void and Night Void</b>: symbols cut out of a disc, so your wallpaper shows through. Color Void takes each app's own color",
+    "🏷️ <b>Tidier ready-made packs</b>: some have new names, like iDevice White and Nova Black, and eleven older ones have retired",
+    "✨ <b>Shapeless Material You icons</b>: symbols alone, in your wallpaper's colors",
+    "🖼️ <b>Easier choice of icons</b>: every kind of pack and icon source on one page, each with a preview",
     "🧩 <b>Adaptive icon packs</b>: design the foreground and background, and let your launcher choose the shape. Try different shapes in the preview first",
     "🌗 <b>New ready-made packs, Adaptive Light and Adaptive Night</b>: your apps' own icons on a calm light or deep violet background",
     "🪄 <b>You choose for missing icons</b>: pick how apps without a Simplycons icon are drawn, from their own icon to a matching symbol",
     "💧 <b>Material You from a picture</b>: pick a color from any image for your palette",
-    "🌐 <b>Twenty-two new languages</b>: Arabic, Bengali, Chinese (Simplified and Traditional), Dutch, Filipino, Hindi, Indonesian, Japanese, Korean, Malay, Persian, Polish, Portuguese (Portugal), Romanian, Russian, Spanish (Latin America), Thai, Turkish, Ukrainian, Urdu and Vietnamese, in Settings or your phone's language. Arabic, Persian and Urdu pages read from right to left",
+    "🌐 <b>Twenty-four new languages</b>: Arabic, Bengali, Chinese (Simplified and Traditional), Czech, Dutch, Filipino, Greek, Hindi, Indonesian, Japanese, Korean, Malay, Persian, Polish, Portuguese (Portugal), Romanian, Russian, Spanish (Latin America), Thai, Turkish, Ukrainian, Urdu and Vietnamese, in Settings or your phone's language. Arabic, Persian and Urdu pages read from right to left",
     "🇺🇸 <b>American and British English</b>: choose the one you prefer in Settings, on Android 13 and later",
     "📜 <b>Licenses in the app</b>: read the full open-source licenses from Help and about, even offline",
-    "🕶️ <b>New ready-made pack, Transparency Dark</b>: see-through dark symbols with no shape behind them, free for everyone",
+    "🕶️ <b>New ready-made pack, Transparent Black</b>: see-through dark symbols with no shape behind them, free for everyone",
     "🛠️ <b>Steadier home screen icons</b>: fixed a crash that could happen while they were being redrawn, and one icon that cannot be drawn no longer holds up the others",
     "🌍 <b>More natural translations</b>: German, Spanish, French and Portuguese texts read better all through the app",
     "📦 <b>Roomier My packs</b>: long names show on two lines, and Export is in the menu of each pack",
