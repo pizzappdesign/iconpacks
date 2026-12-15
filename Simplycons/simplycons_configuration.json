@@ -1,12 +1,14 @@
 {
-  "latestVersion": "1.41",
-  "latestVersionCode": 141,
+  "latestVersion": "1.43",
+  "latestVersionCode": 143,
   "disableRequest": {
-    "below": 141
+    "below": 143
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "💎 <b>Nineteen new ready-made packs</b>: colorful symbols on white in iDevice Light, metals and gems like Gold, Copper, Sapphire and Topaz, see-through Transparent White, and symbols with no shape behind them",
+    "🌈 <b>iDevice Colors Light and iDevice Colors Dark</b>: each icon's background takes its app's own color, with white or black symbols on top",
+    "✏️ <b>Redrawn symbols for the iDevice packs</b>: new drawings for common apps like the weather, calculator, maps and messages",
+    "💎 <b>Twenty-one new ready-made packs</b>: colorful symbols on white in iDevice Light, metals and gems like Gold, Copper, Sapphire and Topaz, see-through Transparent White, and symbols with no shape behind them",
     "🕳️ <b>Color Void, Deep Void and Night Void</b>: symbols cut out of a disc, so your wallpaper shows through. Color Void takes each app's own color",
     "🏷️ <b>Tidier ready-made packs</b>: some have new names, like iDevice White and Nova Black, and eleven older ones have retired",
     "✨ <b>Shapeless Material You icons</b>: symbols alone, in your wallpaper's colors",
@@ -39,6 +41,7 @@
     "🏠 <b>Home screen icons, new limits</b>: up to 10 for free and up to 20 with Pro. Icons already on your home screen stay",
     "📱 <b>Better fit on the home screen</b>: icons and their names suit small grids and Samsung's One UI better",
     "👑 <b>A welcome to Pro</b>: after buying, see what you have and go straight to the ready-made packs",
-    "⚪ <b>Cleaner white icons</b>: a few symbols that were slightly off-white are now pure white like the rest"
+    "⚪ <b>Cleaner white icons</b>: a few symbols that were slightly off-white are now pure white like the rest",
+    "⏱️ <b>Quicker ready-made packs</b>: their first icons show up sooner, and the app needs less memory for them"
   ]
 }
