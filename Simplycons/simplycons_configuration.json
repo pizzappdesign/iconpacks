@@ -1,25 +1,33 @@
 {
-  "latestVersion": "1.18",
-  "latestVersionCode": 118,
+  "latestVersion": "1.33",
+  "latestVersionCode": 133,
   "disableRequest": {
-    "below": 118
+    "below": 133
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
-    "🌐 <b>Two new languages</b>: Japanese and Portuguese (Portugal), in Settings or your phone's language",
+    "🧩 <b>Adaptive icon packs</b>: design the foreground and background, and let your launcher choose the shape. Try different shapes in the preview first",
+    "🌗 <b>New ready-made packs, Adaptive Light and Adaptive Night</b>: your apps' own icons on a calm light or deep violet background",
+    "🪄 <b>You choose for missing icons</b>: pick how apps without a Simplycons icon are drawn, from their own icon to a matching symbol",
+    "💧 <b>Material You from a picture</b>: pick a color from any image for your palette",
+    "🌐 <b>Twenty-two new languages</b>: Arabic, Bengali, Chinese (Simplified and Traditional), Dutch, Filipino, Hindi, Indonesian, Japanese, Korean, Malay, Persian, Polish, Portuguese (Portugal), Romanian, Russian, Spanish (Latin America), Thai, Turkish, Ukrainian, Urdu and Vietnamese, in Settings or your phone's language. Arabic, Persian and Urdu pages read from right to left",
+    "🇺🇸 <b>American and British English</b>: choose the one you prefer in Settings, on Android 13 and later",
+    "📜 <b>Licenses in the app</b>: read the full open-source licenses from Help and about, even offline",
     "🕶️ <b>New ready-made pack, Transparency Dark</b>: see-through dark symbols with no shape behind them, free for everyone",
     "🛠️ <b>Steadier home screen icons</b>: fixed a crash that could happen while they were being redrawn, and one icon that cannot be drawn no longer holds up the others",
     "🌍 <b>More natural translations</b>: German, Spanish, French and Portuguese texts read better all through the app",
     "📦 <b>Roomier My packs</b>: long names show on two lines, and Export is in the menu of each pack",
+    "🚀 <b>Room for launcher names</b>: in the list of launchers, a small paint roller button applies your pack in one tap",
     "👁️ <b>Easier Contrast choice</b>: the four levels in Settings have room for their full names",
     "✍️ <b>Clearer words</b>: shorter, plainer texts all through the app, in every language",
     "🎨 <b>Fresh standard colours</b>: calm backgrounds let your icons stand out, with tangerine buttons, touches of plum and text that is easier to read",
     "🌫️ <b>Softer scrolling</b>: pages, lists and rows fade out at the edges where there is more to see",
     "➕ <b>Clearer create button</b>: a plus on a shape shows the way to a new pack",
-    "👋 <b>New welcome page</b>: colour and shapes up to the top, and more of what the app can do. See it again from Help and about",
+    "👋 <b>New welcome page</b>: colour and shapes up to the top, bolder example icons, and more of what the app can do. See it again from Help and about",
     "📖 <b>Better on folding phones</b>: pages make room for the fold and use the screen up to its edges",
     "⚙️ <b>Clearer Settings</b>: fewer words, and the light, dark and system themes one tap away",
     "💡 <b>Help and about together</b>: everything on one page, with a button for Pro",
-    "👑 <b>New look for Pro</b>: a crown on its button, and a tidier page behind it"
+    "👑 <b>New look for Pro</b>: a crown on its button, and a tidier page behind it, with text the same size as on the welcome page",
+    "⚪ <b>Cleaner white icons</b>: a few symbols that were slightly off-white are now pure white like the rest"
   ]
 }
