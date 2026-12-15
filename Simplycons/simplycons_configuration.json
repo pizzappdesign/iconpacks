@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.34",
-  "latestVersionCode": 134,
+  "latestVersion": "1.37",
+  "latestVersionCode": 137,
   "disableRequest": {
-    "below": 134
+    "below": 137
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
@@ -12,7 +12,7 @@
     "✨ <b>Shapeless Material You icons</b>: symbols alone, in your wallpaper's colors",
     "🖼️ <b>Easier choice of icons</b>: every kind of pack and icon source on one page, each with a preview",
     "🧩 <b>Adaptive icon packs</b>: design the foreground and background, and let your launcher choose the shape. Try different shapes in the preview first",
-    "🌗 <b>New ready-made packs, Adaptive Light and Adaptive Night</b>: your apps' own icons on a calm light or deep violet background",
+    "🌗 <b>New ready-made packs, Adaptive Light and Adaptive Night</b>: your apps' own icons on a soft white or deep black gradient. Icons that would cover it are drawn smaller, so it always shows around them",
     "🪄 <b>You choose for missing icons</b>: pick how apps without a Simplycons icon are drawn, from their own icon to a matching symbol",
     "💧 <b>Material You from a picture</b>: pick a color from any image for your palette",
     "🌐 <b>Twenty-four new languages</b>: Arabic, Bengali, Chinese (Simplified and Traditional), Czech, Dutch, Filipino, Greek, Hindi, Indonesian, Japanese, Korean, Malay, Persian, Polish, Portuguese (Portugal), Romanian, Russian, Spanish (Latin America), Thai, Turkish, Ukrainian, Urdu and Vietnamese, in Settings or your phone's language. Arabic, Persian and Urdu pages read from right to left",
@@ -30,7 +30,9 @@
     "➕ <b>Clearer create button</b>: a plus on a shape shows the way to a new pack",
     "👋 <b>New welcome page</b>: colour and shapes up to the top, bolder example icons, and more of what the app can do. See it again from Help and about",
     "📖 <b>Better on folding phones</b>: pages make room for the fold and use the screen up to its edges",
-    "⚙️ <b>Clearer Settings</b>: fewer words, and the light, dark and system themes one tap away",
+    "⚙️ <b>Clearer Settings</b>: fewer words, and the light, dark and system themes one tap away, as icons that fill in when picked",
+    "↔️ <b>Better before and after</b>: on the home page, slide the line all the way to either side to see every icon in full",
+    "⚡ <b>Smoother motion</b>: the home screen preview opens more smoothly, and the before and after line keeps up with your finger",
     "💡 <b>Help and about together</b>: everything on one page, with a button for Pro",
     "👑 <b>New look for Pro</b>: a crown on its button, and a tidier page behind it, with text the same size as on the welcome page",
     "⚪ <b>Cleaner white icons</b>: a few symbols that were slightly off-white are now pure white like the rest"
