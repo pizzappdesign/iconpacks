@@ -1,11 +1,19 @@
 {
-  "latestVersion": "1.56",
-  "latestVersionCode": 156,
+  "latestVersion": "1.62",
+  "latestVersionCode": 162,
   "disableRequest": {
-    "below": 156
+    "below": 162
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
+    "⚡ <b>Packs ready in half the time</b>: exporting a pack draws several icons at once, so even large and adaptive packs are done much sooner",
+    "🎭 <b>Every app matches your pack</b>: apps without a Simplycons icon now get a themed symbol in your pack's colors, in your own packs and in the designer's ready-made ones. Export your packs again to get them",
+    "🎚️ <b>Themed symbols on the Glyph page</b>: choose between app icons and themed symbols, and how the symbols are drawn, for Standard and Adaptive packs too. Free for everyone",
+    "🔒 <b>Safer purchases</b>: Pro and premium icons are only unlocked by purchases that Google Play has signed for Simplycons",
+    "🔄 <b>Updates on their own</b>: the button to check for updates is gone from Help and about, as Google Play offers new versions right in the app",
+    "📏 <b>Tidier editor</b>: the preview is now one line of five icons, with more room for the controls. Swipe it to see the rest of your pack",
+    "🧹 <b>Simpler Settings</b>: the Preview page is gone. The backdrop buttons are right under the preview",
+    "🖌️ <b>Material You choices on the Style page</b>: pick Simplycons icons or your apps' own symbols, and how apps without a Simplycons icon look, right where you style the pack",
     "🔍 <b>Sharper icons</b>: packs and picture ZIPs now always use the icons' original size, 192 px, so they are no longer enlarged and blurred. Export your packs again to get them",
     "🎨 <b>Material You, your way</b>: choose Simplycons icons or each app's own symbol, for the whole pack or for a single app",
     "📦 <b>Smaller app</b>: the app takes about 4 MB less space and opens a little faster",
