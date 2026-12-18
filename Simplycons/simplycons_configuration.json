@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.00",
-  "latestVersionCode": 100,
+  "latestVersion": "1.03",
+  "latestVersionCode": 103,
   "disableRequest": {
-    "below": 100
+    "below": 103
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
   "releaseNotes": [
