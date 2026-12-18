@@ -1,10 +1,10 @@
 {
-  "latestVersion": "1.03",
-  "latestVersionCode": 103,
+  "latestVersion": "1.05",
+  "latestVersionCode": 105,
   "disableRequest": {
-    "below": 103
+    "below": 105
   },
-  "url": "https://play.google.com/store/apps/details?id=com.italiano.simplycons",
+  "url": "https://play.google.com/store/apps/details?id=com.italiano.iconpackcreator",
   "releaseNotes": [
     "🎉 <b>Welcome to Simplycons</b>: create your own icon pack, right on your phone",
     "🎨 <b>Your style</b>: choose shapes, colors, gradients and effects for every icon at once, or customize a single app",
