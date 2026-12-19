@@ -1,8 +1,8 @@
 {
-  "latestVersion": "1.11",
-  "latestVersionCode": 111,
+  "latestVersion": "1.15",
+  "latestVersionCode": 115,
   "disableRequest": {
-    "below": 111
+    "below": 115
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.iconpackcreator",
   "releaseNotes": [
@@ -20,6 +20,7 @@
     "🛒 <b>Clearer request credits</b>: every pack and its price is shown in full at a glance, before you buy",
     "👑 <b>Simplycons Pro</b>: every ready-made pack, shape and effect, unlimited packs, backups and more, with a one-time purchase",
     "🌍 <b>In your language</b>: translated into about 30 languages",
-    "🔒 <b>Private by design</b>: no ads and no account. Your packs stay on your phone"
+    "🔒 <b>Private by design</b>: no ads and no account. Your packs stay on your phone",
+    "🍕 <b>A fresh look for PizzApp Design</b>: our new logo now greets you in Help and info"
   ]
 }
