@@ -1,16 +1,17 @@
 {
-  "latestVersion": "1.25",
-  "latestVersionCode": 125,
+  "latestVersion": "1.28",
+  "latestVersionCode": 128,
   "disableRequest": {
-    "below": 125
+    "below": 128
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.iconpackcreator",
   "releaseNotes": [
-    "⌨️ <b>New: Keycap Material You</b>: a ready-made keycap pack in your wallpaper's colors, with a vivid key and a pale legend in dark mode, swapped in light mode",
-    "🏷️ <b>New: Sticker Material You</b>: a ready-made sticker pack in your wallpaper's colors, with a vivid symbol and a bright outline that swap places in light and dark mode",
-    "📅 <b>Calendars that show today's date</b> in Sticker Material You and Keycap Material You, in your wallpaper's colors",
-    "🌈 <b>New: Holoscent and Iridescent</b>: two holographic ready-made packs with pearly, color-shifting plates",
-    "🫧 <b>New: Transparent Colors</b>: see-through symbols in each app's vivid brand color, and Transparent White and Black are now 40% opaque",
-    "🎨 <b>True brand colors</b>: ready-made packs now keep every app's own color, even with Samsung's themed icons turned on",
+    "🪩 <b>New: Holo Sticker</b>: a ready-made pack of holographic rainbow symbols with a thin black line, on white die-cut stickers",
+    "⭐ <b>Find new packs faster</b>: new ready-made packs now come first, with a star on them and a <b>New</b> filter of their own",
+    "🔎 <b>Easier to browse</b>: every ready-made category has its own symbol, and a search that finds nothing in one category can look in <b>all packs</b>",
+    "🔷 <b>Every shape in the preview</b>: adaptive packs can now be previewed in <b>all of the app's shapes</b>, with smoother edges and truly square corners",
+    "⚙️ <b>Simpler Settings</b>: everything is now on <b>one page</b>, and Help and about is tidier",
+    "✏️ <b>Clearer editor</b>: Icons, Style and Create are larger and show the full name of the step you are on, and the preview buttons fill in when they are on",
+    "🏷️ <b>Stickers for every app</b>: in sticker packs, apps without a symbol of their own now become round stickers of their icon"
   ]
 }
