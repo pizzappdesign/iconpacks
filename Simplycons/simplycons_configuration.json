@@ -1,24 +1,16 @@
 {
-  "latestVersion": "1.23",
-  "latestVersionCode": 123,
+  "latestVersion": "1.25",
+  "latestVersionCode": 125,
   "disableRequest": {
-    "below": 123
+    "below": 125
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.iconpackcreator",
   "releaseNotes": [
-    "🎉 <b>Welcome to Simplycons</b>: create your own icon pack, right on your phone",
-    "🎨 <b>Your style</b>: choose shapes, colors, gradients and effects for every icon at once, or customize a single app",
-    "💎 <b>More than 50 ready-made packs</b>: apply one as it is, or use it as a starting point for your own",
-    "🌈 <b>Material You</b>: icons that take their colors from your wallpaper or from any picture you pick",
-    "🧩 <b>Standard, adaptive and shapeless packs</b>: keep one shape, let your launcher choose it, or leave the symbols on their own",
-    "✨ <b>Thousands of Simplycons icons</b>: apps without one get a symbol that matches your pack",
-    "👀 <b>Live preview</b>: see your icons on a home screen before you create the pack",
-    "🚀 <b>Made for your launcher</b>: save your pack, install it and follow simple steps to apply it",
-    "🏠 <b>Widget icons</b>: add your icons to the home screen even if your launcher doesn't support icon packs",
-    "🔄 <b>Always up to date</b>: add newly installed apps to your pack whenever you like",
-    "📮 <b>Icon requests</b>: is an icon missing? Ask for it from the app",
-    "👑 <b>Simplycons Pro</b>: every ready-made pack, shape and effect, unlimited packs, backups and more, with a one-time purchase",
-    "🌍 <b>In your language</b>: translated into about 30 languages",
-    "🔒 <b>Private by design</b>: no ads and no account. Your packs stay on your phone"
+    "⌨️ <b>New: Keycap Material You</b>: a ready-made keycap pack in your wallpaper's colors, with a vivid key and a pale legend in dark mode, swapped in light mode",
+    "🏷️ <b>New: Sticker Material You</b>: a ready-made sticker pack in your wallpaper's colors, with a vivid symbol and a bright outline that swap places in light and dark mode",
+    "📅 <b>Calendars that show today's date</b> in Sticker Material You and Keycap Material You, in your wallpaper's colors",
+    "🌈 <b>New: Holoscent and Iridescent</b>: two holographic ready-made packs with pearly, color-shifting plates",
+    "🫧 <b>New: Transparent Colors</b>: see-through symbols in each app's vivid brand color, and Transparent White and Black are now 40% opaque",
+    "🎨 <b>True brand colors</b>: ready-made packs now keep every app's own color, even with Samsung's themed icons turned on",
   ]
 }
