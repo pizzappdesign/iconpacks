@@ -1,17 +1,18 @@
 {
-  "latestVersion": "1.28",
-  "latestVersionCode": 128,
+  "latestVersion": "1.30",
+  "latestVersionCode": 130,
   "disableRequest": {
-    "below": 128
+    "below": 130
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.iconpackcreator",
   "releaseNotes": [
-    "🪩 <b>New: Holo Sticker</b>: a ready-made pack of holographic rainbow symbols with a thin black line, on white die-cut stickers",
-    "⭐ <b>Find new packs faster</b>: new ready-made packs now come first, with a star on them and a <b>New</b> filter of their own",
-    "🔎 <b>Easier to browse</b>: every ready-made category has its own symbol, and a search that finds nothing in one category can look in <b>all packs</b>",
-    "🔷 <b>Every shape in the preview</b>: adaptive packs can now be previewed in <b>all of the app's shapes</b>, with smoother edges and truly square corners",
-    "⚙️ <b>Simpler Settings</b>: everything is now on <b>one page</b>, and Help and about is tidier",
-    "✏️ <b>Clearer editor</b>: Icons, Style and Create are larger and show the full name of the step you are on, and the preview buttons fill in when they are on",
-    "🏷️ <b>Stickers for every app</b>: in sticker packs, apps without a symbol of their own now become round stickers of their icon"
+    "💧 <b>New: Liquify and Liquify Dark</b>: two ready-made packs of dark glass that melts into your wallpaper, with white symbols or each app's own color",
+    "🪩 <b>More new ready-made packs</b>: Holo Sticker, Sticker Material You and Keycap Material You",
+    "🎄 <b>Six new seasonal effects with Pro</b>: Christmas lights, Holly and berries, Fireworks, Easter eggs, Lucky clovers and Watermelon slices",
+    "✨ <b>New effects: Metal chrome and Metal gold</b>: turn your symbols into polished metal, <b>free for everyone</b>",
+    "🎈 <b>Five more effects with Pro</b>: Balloon, Fluted glass, Holo foil, Layered paper and Dither",
+    "🖼️ <b>Change any icon</b>: in your own packs, open an app and pick another symbol from <b>thousands of Simplycons icons</b>, or go back to the original in one tap",
+    "🔎 <b>Effects are easier to find</b>: the newest ones come first, and every group has its own symbol",
+    "🚩 <b>Report a wrong icon</b>: the button is now right under the icon when you open an app"
   ]
 }
