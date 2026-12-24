@@ -1,11 +1,13 @@
 {
-  "latestVersion": "1.30",
-  "latestVersionCode": 130,
+  "latestVersion": "1.32",
+  "latestVersionCode": 132,
   "disableRequest": {
-    "below": 130
+    "below": 132
   },
   "url": "https://play.google.com/store/apps/details?id=com.italiano.iconpackcreator",
   "releaseNotes": [
+    "🌙 <b>New: four Moonrim packs</b>: Moonrim, Moonrim White, Moonrim Haze and Moonrim Haze White, with tinted glass symbols on dark plates lit from below. The Haze ones let your wallpaper through",
+    "🏷️ <b>Sales now show in the app</b>: when Simplycons Pro or request credits are discounted, you see the sale price, the regular price and how much you save",
     "💧 <b>New: Liquify and Liquify Dark</b>: two ready-made packs of dark glass that melts into your wallpaper, with white symbols or each app's own color",
     "🪩 <b>More new ready-made packs</b>: Holo Sticker, Sticker Material You and Keycap Material You",
     "🎄 <b>Six new seasonal effects with Pro</b>: Christmas lights, Holly and berries, Fireworks, Easter eggs, Lucky clovers and Watermelon slices",
